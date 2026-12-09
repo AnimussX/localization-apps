@@ -1,5 +1,5 @@
 {
-"version": 3,
+"version": 4,
 "titles": {
 "\"M\" for Murder": "«У» — значит «убийство»",
 "A Business Opportunity": "Возможность заработать",
@@ -1570,8 +1570,8 @@
 "Nation Chest, Mount Ithome Fort": "Сундук с казной, Крепость на горе Итома",
 "Nation Chest, Murex Dyeing Facility": "Сундук с казной, Красильня мурекса",
 "Nation Chest, Myrina Fort": "Сундук с казной, Крепость Мирина",
-"Nation Treasure, Akrokorinth Fort": "Сокровище нации, Крепость Акрокоринф",
-"Nation Treasure, Desphina Fort": "Сокровище нации, Крепость Десфина",
+"Nation Treasure, Akrokorinth Fort": "Казна, Крепость Акрокоринф",
+"Nation Treasure, Desphina Fort": "Казна, Крепость Десфина",
 "Nauplia": "Навплия",
 "Nauplia Harbour": "Гавань Навплии",
 "Nauplia Ship Dock": "Пристань Навплии",
@@ -2708,7 +2708,7 @@
 "Ostraka (Riddle)": "Остраконы (загадка)",
 "Ostraka (Solution)": "Остраконы (решение)",
 "Xenia's Treasure": "Сокровище Ксении",
-"National Treasure": "Национальное сокровище",
+"National Treasure": "Казна",
 "Orichalcum": "Орихалк",
 "Treasure": "Сокровище",
 "Historical Location": "Историческое место",
